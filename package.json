@@ -1,0 +1,54 @@
+{
+    "name": "dsh-finance-review",
+    "version": "1.0.1",
+    "private": false,
+    "description": "财务核查与制表工作法：账龄分档、调整分录、勾稽核对、交付校验。每个数字都有去处。/ Aging buckets, adjustments, tie-outs and delivery gates for financial workbooks, as a DSH skill.",
+    "type": "module",
+    "exports": {
+        ".": "./index.js",
+        "./locale/*.json": "./locale/*.json",
+        "./icon": "./icon.svg"
+    },
+    "files": [
+        "index.js",
+        "cordis.patch.yml",
+        "locale/*.json",
+        "skill",
+        "docs",
+        "icon.svg"
+    ],
+    "dsh": {
+        "bundle": {
+            "patch": "./cordis.patch.yml"
+        }
+    },
+    "keywords": [
+        "dsh-plugin",
+        "dsh",
+        "deepseek-harness",
+        "skill",
+        "finance",
+        "accounting",
+        "excel",
+        "aging",
+        "reconciliation",
+        "audit",
+        "财务",
+        "账龄",
+        "对账",
+        "核查"
+    ],
+    "license": "MIT",
+    "author": "hzdw327",
+    "engines": {
+        "dsh": "^0.2.0-rc.1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/hzdw327/dsh-finance-review.git"
+    },
+    "homepage": "https://github.com/hzdw327/dsh-finance-review#readme",
+    "bugs": {
+        "url": "https://github.com/hzdw327/dsh-finance-review/issues"
+    }
+}

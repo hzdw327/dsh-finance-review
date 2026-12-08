@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Finance review">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0c2140"/>
+      <stop offset="0.55" stop-color="#15416d"/>
+      <stop offset="1" stop-color="#20629b"/>
+    </linearGradient>
+    <linearGradient id="sheet" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#e9f1fa"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#4a8ac8"/>
+      <stop offset="1" stop-color="#74b3e8"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#2f8f7a"/>
+      <stop offset="1" stop-color="#4bb99b"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#d9982a"/>
+      <stop offset="1" stop-color="#f2c163"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#33c987"/>
+      <stop offset="1" stop-color="#0e9460"/>
+    </linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="9" stdDeviation="12" flood-color="#04101f" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="400" cy="108" r="152" fill="#ffffff" opacity="0.055"/>
+  <circle cx="104" cy="438" r="176" fill="#000000" opacity="0.12"/>
+
+  <g filter="url(#soft)">
+    <rect x="112" y="88" width="288" height="336" rx="32" fill="url(#sheet)"/>
+    <rect x="112" y="88" width="288" height="336" rx="32" fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="3"/>
+
+    <rect x="148" y="128" width="146" height="15" rx="7.5" fill="#123459" opacity="0.85"/>
+    <rect x="148" y="160" width="92" height="9" rx="4.5" fill="#123459" opacity="0.26"/>
+
+    <rect x="148" y="296" width="40" height="62" rx="11" fill="url(#b1)"/>
+    <rect x="202" y="274" width="40" height="84" rx="11" fill="url(#b2)"/>
+    <rect x="256" y="252" width="40" height="106" rx="11" fill="url(#b3)"/>
+
+    <rect x="148" y="376" width="214" height="6" rx="3" fill="#123459" opacity="0.15"/>
+  </g>
+
+  <g filter="url(#soft)">
+    <circle cx="378" cy="366" r="66" fill="url(#badge)"/>
+    <circle cx="378" cy="366" r="66" fill="none" stroke="#ffffff" stroke-opacity="0.6" stroke-width="4"/>
+    <path d="M347 367 L368 388 L409 344" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
